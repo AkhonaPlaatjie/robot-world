@@ -7,16 +7,16 @@ public class World {
     public int height;
     public List<Robot> robots;
     public int visability; // numbers of steps
-    public List<String> obstacle;
+    public List<Obstacle> obstacles;
 
     //costructors
 
-    World(int width, int height, String listOfRobots, int visability){
+    World(int width, int height, int visability){
         this.width = width;
         this.height = height;
         this.robots = new ArrayList<>();
         this.visability = visability;
-        this.obstacle = new ArrayList<>();
+        this.obstacles = new ArrayList<>();
 
     }
 
@@ -49,4 +49,9 @@ public class World {
         }
         return true; // here there is a no robot found
     }
+    void addObstacle(Obstacle obstacle){
+        obstacles.add(obstacle);
+
+    }
+
 }
